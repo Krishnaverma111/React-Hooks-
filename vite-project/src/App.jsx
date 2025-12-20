@@ -7,7 +7,7 @@ export default function App() {
   return (
     <div>
       {/* <Text/> */}
-      {/* <Part2/> */}
+      <Part2/>
     </div>
   )
 }
